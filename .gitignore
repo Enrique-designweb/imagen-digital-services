@@ -1,0 +1,38 @@
+# Created by the instruction pack. Phase 0 merges the Next.js gitignore into this file.
+# Keep the three entries below.
+
+CLAUDE.local.md
+.env
+.env*.local
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# testing
+/coverage
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
