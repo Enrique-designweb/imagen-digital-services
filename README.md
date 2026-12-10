@@ -1,24 +1,20 @@
-# imagen.digital — cómo trabajar con Claude Code
+# imagen.digital — 
 
 Este paquete no es el sitio. Es el contrato que Claude Code tiene que obedecer mientras lo construye, **una fase por vez**.
-
-La guía vieja de 13 prompts queda retirada. No la pegues. Está escrita para Next 15 y Tailwind 3, y varios componentes vienen con el JSX cortado.
 
 ## Qué archivo lee Claude
 
 | Archivo | Cuándo entra |
 |---|---|
-| `CLAUDE.md` | Siempre, al abrir el proyecto. Importa los tres de abajo. |
-| `design.md` | Siempre, vía el import |
-| `security.md` | Siempre, vía el import |
-| `architecture.md` | Siempre, vía el import |
-| `.claude/rules/phase-gate.md` | Siempre. Impide que un prompt se salte la fase. |
-| `.claude/rules/contact.md` | Solo cuando toca el formulario |
-| `docs/phases.md` | Solo cuando lanzas un `/phase-*` |
-| `docs/content.md` | Solo en las fases que pegan el copy |
-| `docs/STATUS.md` | El semáforo. `current` es la única fase permitida. |
-
-En Linux el archivo se llama `CLAUDE.md`, con esas mayúsculas. `claude.md` no se carga.
+| `CLAUDE.md` | Siempre, al abrir el proyecto. Importa los tres de abajo.
+| `design.md`
+| `security.md`
+| `architecture.md`
+| `.claude/rules/phase-gate.md` | Siempre. Impide que un prompt se salte la fase.
+| `.claude/rules/contact.md` | Solo cuando toca el formulario 
+| `docs/phases.md` | Solo cuando lanzas un `/phase-*` 
+| `docs/content.md` | Solo en las fases que pegan el copy
+| `docs/STATUS.md` | El semáforo. `current` es la única fase permitida. 
 
 ## Puesta en marcha
 
